@@ -1,0 +1,21 @@
+# DevOps Engineering Fundamentals & CI/CD Pipelines
+
+## 1. What is DevOps?
+DevOps is a set of practices, tools, and cultural philosophy that automates and integrates the processes between software development and IT teams. It emphasizes team empowerment, cross-team communication and collaboration, and technology automation.
+
+## 2. Core Pillars of DevOps
+1. **Continuous Integration (CI)**: Developers frequently merge code into a central repository where automated builds and unit tests run (e.g., GitHub Actions, GitLab CI, Jenkins).
+2. **Continuous Delivery / Deployment (CD)**: Automatically preparing code changes for a release to staging or automatically deploying approved releases to production environments.
+3. **Infrastructure as Code (IaC)**: Managing and provisioning infrastructure through declarative definition files rather than manual processes (e.g., Terraform, Ansible, AWS CloudFormation).
+4. **Monitoring & Observability**: Real-time tracking of application performance, system health, and logs using tools like Prometheus, Grafana, ELK Stack, and Datadog.
+
+## 3. Containerization and Orchestration
+- **Docker**: Packages applications and their dependencies into lightweight, portable containers ensuring consistent execution across dev, test, and production environments.
+- **Kubernetes (K8s)**: An open-source container orchestration system for automating application deployment, scaling, service discovery, and management across cluster nodes.
+
+## 4. Key Metrics (DORA Metrics)
+The DevOps Research and Assessment (DORA) framework identifies four critical metrics of software delivery performance:
+- **Deployment Frequency (DF)**: How often an organization successfully releases to production.
+- **Lead Time for Changes (LTTC)**: The time it takes for a commit to get into production.
+- **Change Failure Rate (CFR)**: The percentage of deployments causing a failure in production.
+- **Time to Restore Service (MTTR)**: How long it takes to recover from an incident or outage.

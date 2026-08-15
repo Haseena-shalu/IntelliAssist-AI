@@ -1,0 +1,33 @@
+# IntelliAssist AI: Smart Document AI Assistant
+# Core Web & UI
+streamlit>=1.35.0
+
+# Document Processing
+pypdf>=4.2.0
+python-docx>=1.1.2
+
+# NLP, Embeddings & Vector Search
+sentence-transformers>=3.0.0
+torch>=2.2.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
+vaderSentiment>=3.3.2
+nltk>=3.8.1
+
+# Generative AI & LLM Providers
+google-generativeai>=0.7.0
+google-genai>=0.1.0
+openai>=1.30.0
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+
+# Utilities & Configuration
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+plotly>=5.22.0
+pandas>=2.2.0
+
+# Testing & Development
+pytest>=8.2.0
+pytest-mock>=3.14.0

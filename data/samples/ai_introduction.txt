@@ -1,0 +1,29 @@
+# Artificial Intelligence & Machine Learning: Comprehensive Overview
+
+## 1. Introduction to Artificial Intelligence
+Artificial Intelligence (AI) is the simulation of human intelligence processes by computer systems. These processes include learning (the acquisition of information and rules for using it), reasoning (using rules to reach approximate or definite conclusions), and self-correction. Particular applications of AI include expert systems, speech recognition, machine vision, and natural language processing (NLP).
+
+## 2. Foundations of Machine Learning
+Machine Learning (ML) is a core subset of AI focusing on the development of algorithms that allow computers to learn from data and make predictions without being explicitly programmed. ML paradigms are categorized into:
+- **Supervised Learning**: Training models on labeled datasets (e.g., Linear Regression, Random Forest, Support Vector Machines, Neural Networks).
+- **Unsupervised Learning**: Discovering hidden patterns and structures in unlabeled data (e.g., K-Means Clustering, Principal Component Analysis, Autoencoders).
+- **Reinforcement Learning**: Agents learning optimal actions through trial-and-error rewards and penalties within an environment (e.g., Q-Learning, Deep Q-Networks, PPO).
+
+## 3. Deep Learning and Neural Architectures
+Deep Learning utilizes multi-layered Artificial Neural Networks (ANNs) inspired by the biological structure of the human brain. Key architectural innovations include:
+- **Convolutional Neural Networks (CNNs)**: Highly effective for computer vision, image classification, and object detection by applying spatial convolutions.
+- **Recurrent Neural Networks (RNNs) and LSTMs**: Designed to process sequential data and time series, overcoming vanishing gradient problems via memory gates.
+- **Transformers**: Introduced in the landmark 2017 paper "Attention Is All You Need", Transformers replaced recurrence with self-attention mechanisms, enabling massive parallelization and giving rise to Large Language Models (LLMs) such as GPT-4, Gemini, and Claude.
+
+## 4. Retrieval-Augmented Generation (RAG)
+Retrieval-Augmented Generation (RAG) is an architectural framework that enhances Large Language Model outputs by retrieving authoritative facts from an external knowledge base prior to generating a response. 
+Key steps in a RAG pipeline include:
+1. **Document Ingestion**: Parsing PDFs, DOCX, and TXT files.
+2. **Text Chunking**: Splitting long documents into semantically coherent chunks with overlap.
+3. **Embedding Generation**: Converting text chunks into dense continuous vector representations using models like Sentence Transformers.
+4. **Vector Database Indexing**: Storing vectors in high-performance indices such as FAISS or ChromaDB.
+5. **Semantic Similarity Search**: Matching user query vectors against indexed vectors using Cosine Similarity or Inner Product.
+6. **Prompt Augmentation**: Supplying retrieved context directly into the prompt to prevent hallucinations and ground responses.
+
+## 5. Ethical Considerations in AI
+As AI systems become ubiquitous, ethical principles such as algorithmic fairness, transparency, data privacy, and mitigation of bias must guide model development and deployment.

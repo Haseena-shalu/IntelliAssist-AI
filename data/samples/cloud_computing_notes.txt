@@ -1,0 +1,23 @@
+# Cloud Computing Architecture & Service Models
+
+## 1. Overview of Cloud Computing
+Cloud computing delivers on-demand computing services—including servers, storage, databases, networking, software, and analytics—over the Internet ("the cloud"). It offers flexible resources, faster innovation, and economies of scale.
+
+## 2. Cloud Deployment Models
+Organizations deploy cloud infrastructure through four primary models:
+1. **Public Cloud**: Cloud resources owned and operated by a third-party cloud service provider (e.g., AWS, Microsoft Azure, Google Cloud Platform).
+2. **Private Cloud**: Infrastructure used exclusively by a single business or organization, hosted on-premises or by a third party.
+3. **Hybrid Cloud**: Combines public and private clouds, bound together by standardized technology that allows data and apps to be shared between them.
+4. **Multi-Cloud**: Utilizing multiple public cloud services from more than one provider to avoid vendor lock-in and optimize workload placement.
+
+## 3. Core Cloud Service Categories
+- **Infrastructure as a Service (IaaS)**: Rent IT infrastructure (virtual machines, storage, networks, operating systems) on a pay-as-you-go basis (e.g., Amazon EC2, Google Compute Engine).
+- **Platform as a Service (PaaS)**: Provides an on-demand environment for developing, testing, delivering, and managing software applications without worrying about underlying servers (e.g., AWS Elastic Beanstalk, Heroku, Google App Engine).
+- **Software as a Service (SaaS)**: Delivers software applications over the internet, accessible via a web browser (e.g., Microsoft 365, Google Workspace, Salesforce).
+- **Function as a Service (FaaS / Serverless)**: Enables developers to build and run code without provisioning or managing servers (e.g., AWS Lambda, Google Cloud Functions).
+
+## 4. Key Architectural Principles
+- **High Availability (HA)**: Designing systems across multiple Availability Zones (AZs) to guarantee 99.99% uptime.
+- **Scalability and Elasticity**: Auto-scaling resources dynamically in response to real-time traffic spikes.
+- **Security and Compliance**: Implementing the Shared Responsibility Model, encryption at rest (AES-256) and in transit (TLS 1.3), and Identity & Access Management (IAM).
+- **Cost Optimization**: Utilizing spot instances, reserved capacity, and FinOps monitoring tools to reduce cloud expenditure.

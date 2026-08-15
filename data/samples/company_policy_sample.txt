@@ -1,0 +1,19 @@
+# Apex Technologies Inc. - Employee Handbook & Corporate Policy
+
+## Section 1: Working Hours & Remote Work Guidelines
+Apex Technologies embraces a modern hybrid working policy. Core collaborative working hours are 10:00 AM to 4:00 PM Eastern Time. Full-time employees are eligible for up to 3 days of remote work per week with supervisor pre-approval. Employees working remotely must maintain high-speed internet connectivity (minimum 50 Mbps download speed) and adhere to corporate data security standards.
+
+## Section 2: Paid Time Off (PTO) and Leave Policy
+- **Annual Vacation Leave**: Full-time employees receive 20 days of paid annual vacation accrued monthly.
+- **Sick & Wellness Leave**: 10 days of paid sick leave annually. Medical documentation is required for consecutive absences exceeding 3 days.
+- **Parental Leave**: 16 weeks of fully paid parental leave for primary caregivers, and 8 weeks for secondary caregivers following the birth or adoption of a child.
+- **Bereavement Leave**: Up to 5 consecutive paid days for immediate family members.
+
+## Section 3: Information Security & Data Protection Policy
+1. **Device Encryption**: All company-issued laptops must have Full Disk Encryption (BitLocker / FileVault) enabled at all times.
+2. **Password Standards**: Passwords must contain at least 14 characters, including uppercase, lowercase, numbers, and special characters, and must be rotated every 90 days. Multi-Factor Authentication (MFA) is mandatory across all accounts.
+3. **Data Classification**: Confidential company and customer data must never be transmitted over unsecured public Wi-Fi without active VPN connection.
+4. **AI Tool Usage Policy**: Employees must not paste sensitive customer PII or proprietary source code into public, unvetted AI chatbots. Only approved internal tools (like IntelliAssist AI) are authorized for document processing.
+
+## Section 4: Professional Development Reimbursement
+Apex Technologies provides each full-time employee with an annual learning budget of $2,500 USD for technical certifications, academic conferences, textbooks, and software training courses.
